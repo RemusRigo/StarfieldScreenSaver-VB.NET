@@ -1,6 +1,7 @@
 # Starfield ScreenSaver
 Starfield ScreenSaver
 
+![Screenshot](https://github.com/RemusRigo/StarfieldScreenSaver-VB.NET/blob/main/Screenshots/Screenshot.png)
 
 
 ## 👤 Author
@@ -40,6 +41,7 @@ See the [User's Guide](UsersGuide.md) for downloads, runtimes, installation and 
 
 ## 🗺️ Roadmap
 
+* 2026-11-06: Add: Screenshot
 * 2026-10-25: Fix: .NET Framework 4.8 build
 * 2026-10-25: Add: Preview in the Screen Saver Settings dialog
 * 2026-10-24: Fix: Per-monitor DPI awareness
