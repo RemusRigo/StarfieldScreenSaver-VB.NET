@@ -29,18 +29,22 @@ See the [User's Guide](UsersGuide.md) for downloads, runtimes, installation and 
 ## ⚙️ Statistics
 
 ![VB.NET](https://img.shields.io/badge/Language-VB.NET-blue)
-![.NETFramework4.8](https://img.shields.io/badge/Runtime-.NET%20Framework%204.8-lightblue)
+<br>
+![.NET4.8](https://img.shields.io/badge/Runtime-.NET%20Framework%204.8-lightblue)
 ![.NET8.0](https://img.shields.io/badge/Runtime-.NET%208.0-lightblue)
 ![.NET10.0](https://img.shields.io/badge/Runtime-.NET%2010.0-lightblue)
+<br>
 ![VS](https://img.shields.io/badge/IDE-Visual%20Studio-purple)
 <br>
 ![status](https://img.shields.io/badge/status-completed-brightgreen)
-![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/RemusRigo/StarfieldScreenSaver-VB.NET/total)
+<br>
+![Downloads](https://img.shields.io/github/downloads/RemusRigo/StarfieldScreenSaver-VB.NET/total)
 
 
 
 ## 🗺️ Roadmap
 
+* 2026-11-27: Fix: IDE error for multiple frameworks
 * 2026-11-06: Add: Screenshot
 * 2026-10-25: Fix: .NET Framework 4.8 build
 * 2026-10-25: Add: Preview in the Screen Saver Settings dialog

@@ -10,8 +10,9 @@
    <Platforms>x64;x86</Platforms>
    <RootNamespace>StarfieldSS</RootNamespace>
    <StartupObject>StarfieldSS.MainProgram</StartupObject>
-   <UseWindowsForms>true</UseWindowsForms>
    <TargetFrameworks>net48;net8.0-windows;net10.0-windows</TargetFrameworks>
+   <TargetFrameworks Condition="'$(BuildingInsideVisualStudio)' == 'true'">net10.0-windows</TargetFrameworks>
+   <UseWindowsForms>true</UseWindowsForms>
 </PropertyGroup>
 
 <PropertyGroup Condition="'$(TargetFramework)' != ''">
